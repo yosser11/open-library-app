@@ -1,0 +1,18 @@
+<div *ngIf="book">
+  <h2>{{ book.title }}</h2>
+  <h4>{{ book.subtitle }}</h4>
+  <p>
+  Année de première édition: 
+  {{ book.first_publish_year ||
+   book.first_publish_date ||
+  (book.created?.value | slice:0:4) ||  'Inconnue'
+    }}
+</p>
+  <p>
+    {{
+      typeof book.description === 'string' ? book.description : book.description?.value || 'Description non disponible'
+    }}
+  </p>
+</div>
+
+

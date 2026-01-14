@@ -1,0 +1,37 @@
+.search-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Gravitas One', cursive;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 2px solid #050a3b;
+  border-radius: 6px;
+  font-family: 'Gravitas One', cursive;
+}
+
+.search-box button {
+  padding: 10px 16px;
+  font-size: 14px;
+  background-color:#050a3b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Gravitas One', cursive;
+  transition: background-color 0.3s ease;
+}
+
+.search-box button:hover {
+  background-color: #a4b2e1;
+}
+
